@@ -1,0 +1,29 @@
+# Modules
+
+| **Module** | **Type** | **Description** |
+|:-----------|:---------|:----------------|
+| ontopia-engine | jar      | Ontopia API and backends |
+| ontopia-navigator | jar      | Ontopia Navigator framework |
+| ontopia-webed | jar      | Web form framework (deprecated) |
+| ontopia-classify | jar      | Automatic classification tool |
+| ontopia-contentstore | jar      | Link to binary data |
+| ontopia-db2tm | jar      | Extract and integrate with an SQL database |
+| ontopia-jdbcspy6 | jar      | Debug Ontopia SQL operations |
+| ontopia-rdf | jar      | Import / export RDF data |
+| ontopia-realm | jar      | JAAS implementation for Ontopia |
+| ontopia-schema | jar      | Schema tools (deprecated) |
+| ontopia-tmprefs | jar      | Use topicmap as java.util.preferences backend |
+| ontopia-tmrap | jar      | Webservice for communication between Ontopia servers |
+| ontopia-tmrap-aar | aar      | Axis build for TMRAP |
+| ontopia-vizigator | jar      | The Vizigator applet |
+| ontopoly-editor | jar      | The base code of Ontopoly |
+| webapp-accessctl | war      | Webapp for managing access control |
+| webapp-i18n | war      | Demonstration webapp in the languages domain |
+| webapp-manage | war      | Webapp to manage topicmap sources |
+| webapp-omnigator | war      | The Omnigator webapp |
+| webapp-ontopoly | war      | The Ontopoly webapp |
+| webapp-ontopoly-standalone |          | A standalone bundle for Ontopoly |
+| webapp-root | war      | The index page of the Ontopia distribution |
+| webapp-tmrap | war      | The Axis webapp containing TMRAP |
+| webapp-xmltools | war      | Practice/demo webapp |
+| ontopia-distribution-tomcat | dir/zip  | Fully build Ontopia distribution |
