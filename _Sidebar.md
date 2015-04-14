@@ -25,7 +25,6 @@
   * [[Howto build|HowToBuild]]
   * [[ Howto build with Maven|HowToBuildOntopiaMaven]]
 * **[[Roadmap|TheRoadmap]]**
-  * [[ontopia-5.2|Ontopia52]]
   * [[ontopia-5.1|Ontopia51]]
   * [[WishList]]
 * **[[Sandbox|TheSandbox]]**
