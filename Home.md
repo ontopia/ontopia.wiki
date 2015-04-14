@@ -1,3 +1,5 @@
+<img src="http://www.ontopia.net/images/logoBig.gif"/>
+
 # Introduction
 This is the Ontopia project wiki. Please select a topic from the table of contents on the right.
 
