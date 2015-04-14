@@ -1,5 +1,6 @@
-* [[Introduction|Home]]
-* **About Ontopia**
+[[Introduction|Home]]
+
+**About Ontopia**
   * [[Mission statement|MissionStatement]]
   * [[What's new|WhatsNew]]
   * [[Users|OntopiaUsers]]
@@ -10,10 +11,12 @@
     * [[Reporting an issue|HowToReportIssues]]
   * [[Screenshots]]
   * [[Download statistics|DownloadStats]]
-* **Installation**
+
+**Installation**
   * [[Requirements|RuntimeEnvironment]]
   * [[Java version|JavaVersionPolicy]]
-* **Using Ontopia**
+
+**Using Ontopia**
   * [[Ontopoly tips|OntopolyHowTo]]
   * [[Tolog tips|TologTips]]
   * [[Testing|UnitTestGuide]]
@@ -21,19 +24,23 @@
   * [[Eclise support|EclipseSupport]]
   * [[Spring support|SpringSupport]]
   * [[Other languages|OtherLanguages]]
-* **Building Ontopia from source**
+
+**Building Ontopia from source**
   * [[Howto build|HowToBuild]]
   * [[ Howto build with Maven|HowToBuildOntopiaMaven]]
-* **[[Roadmap|TheRoadmap]]**
+
+**[[Roadmap|TheRoadmap]]**
   * [[ontopia-5.1|Ontopia51]]
   * [[WishList]]
-* **[[Sandbox|TheSandbox]]**
+
+**[[Sandbox|TheSandbox]]**
   * [[SD-share|SDshareImplementation]]
   * [[LifeRay integration|HowToBuildLiferayIntegration]]
   * [[LifeRay todo|LiferayTodo]]
   * [[Toma|TomaImplementation]]
   * [[Sample application|StormbergSampleApp]]
-* **Developing Ontopia**
+
+**Developing Ontopia**
   * [[BecomingACommitter]]
   * [[HowToFixBugs]]
   * [[CodingGuidelines]]
