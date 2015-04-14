@@ -22,7 +22,7 @@ Place each public class in a separate file. Avoid nested classes except in the c
 
 The structure of the program file should be as follows:
 
-```
+```java
 *blank*
       Package name
 *blank*
@@ -35,7 +35,7 @@ The structure of the program file should be as follows:
 
 Example:
 
-```
+```java
 
 package net.ontopia.topicmaps.impl.virtual;
 
@@ -103,7 +103,7 @@ Code should normally never be commented out in code that is checked in. Instead,
 
 All packages, classes, methods and fields should have javadoc comments attached to them. The recommended style is:
 
-```
+```java
 /**
  * LABEL: ...
  */
@@ -129,16 +129,16 @@ The idea is that every javadoc comment starts with a label like "PUBLIC:". Publi
 
 The available labels are:
 
-* ```PUBLIC```: the construct is part of the public API and users are free to use it as they see fit.<br>
-* ```INTERNAL```: the construct is used internally by the system. Code outside the system should never use this construct even though they may do so according to the access specifiers.<br>
-* ```DEPRECATED```: the construct has been deprecated and should no longer be used. An alternative construct is usually provided.<br>
-* ```EXPERIMENTAL```: the construct is not yet approved as being part of the public api. The stability and result of using these methods is not guaranteed.</li></ul>
+* `PUBLIC`: the construct is part of the public API and users are free to use it as they see fit.
+* `INTERNAL`: the construct is used internally by the system. Code outside the system should never use this construct even though they may do so according to the access specifiers.
+* `DEPRECATED`: the construct has been deprecated and should no longer be used. An alternative construct is usually provided.
+* `EXPERIMENTAL`: the construct is not yet approved as being part of the public api. The stability and result of using these methods is not guaranteed.
 
 ## Tags
 
-The ```@author``` tag should not be used, nor should authorship be indicated in any other way in the file.
+The `@author` tag should not be used, nor should authorship be indicated in any other way in the file.
 
-The ```@Override``` tag should be used for methods which override a method declaration in a superclass. The ```@Override``` tag **must not** be used to indicate that the method belongs to an interface (that's a Java 6 feature). Take care if your IDE tries to be smart and adds the ```@Override``` tag automatically to these methods.
+The `@Override` tag should be used for methods which override a method declaration in a superclass. The `@Override` tag **must not** be used to indicate that the method belongs to an interface (that's a Java 6 feature). Take care if your IDE tries to be smart and adds the `@Override` tag automatically to these methods.
 
 # Resource
 
