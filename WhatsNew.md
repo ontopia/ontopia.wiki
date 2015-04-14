@@ -8,11 +8,11 @@ This release is a bug fix and cleanup release and adds the new NameIF interface.
 
 The following changes have been made:
 
- * Added NameIF interface to support operations that can return any name.
+ * Added `NameIF` interface to support operations that can return any name.
  * More generics were added to the Ontopia interfaces
  * The dependencies to patched artifacts hosted by the Ontopia repository (jing, trove and touchgraph) have been refactored to their respected pulic counterparts. This means the Ontopia repository is no longer present in the POM.
- * Removed the PoolableSetFactoryIF, PoolableSetIF and SetPoolIF interfaces and their implementing classes.
- * Improved the closing of TopicMapSourceIF objects when closing a TopicMapRepositoryIF object fixing possible memory leaks and clustering issues.
+ * Removed the `PoolableSetFactoryIF`, `PoolableSetIF` and `SetPoolIF` interfaces and their implementing classes.
+ * Improved the closing of `TopicMapSourceIF` objects when closing a `TopicMapRepositoryIF` object fixing possible memory leaks and clustering issues.
  * Added missing implementations for persisting reference title and base address changes in an RDBMS environment
  * Added functionality to LTM parser that allows reification based on a prefixed PSI
  * Added functionality to LTM parser that allows predefined PSI prefixes to be used when exporting a topic map
