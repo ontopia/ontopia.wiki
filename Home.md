@@ -15,6 +15,8 @@ If you are a starting user of Ontopia, or want more general information, we reco
 
 > **Note**: Using older versions is not advised
 
+---
+
 ## Using Ontopia
 You can use the above link to download a full Ontopia package that includes a fully configured 
 [Tomcat](http://tomcat.apache.org/) instance that you can run on your local machine. This will allow you to start 
@@ -31,6 +33,8 @@ applications yourself:
 </dependency>
 ````
 See the [[Modules]] page for more possible maven modules and their function.
+
+---
 
 ## Need more help?
 * We have a [home page](http://www.ontopia.net).
