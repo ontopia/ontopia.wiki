@@ -1,4 +1,5 @@
-# Modules
+Below is a list of modules provided by the Ontopia framework.
+These modules also corresponds to the maven artifact id's.
 
 | **Module** | **Type** | **Description** |
 |:-----------|:---------|:----------------|
