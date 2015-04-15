@@ -10,9 +10,10 @@ and not the source code if you just want to use Ontopia.
 
 # Install Ontopia
  * Unpack the distribution in a location of your choice.
-> **Note**: Make sure there are no whitespace characters in your installation path, as Ontopia will fail to start.
  * All the documentation is in the `doc` directory, have a look at `Installation and getting started` under 
    `General documents` for more details on installation options.
+
+> **Note**: Make sure there are no whitespace characters in your installation path, as Ontopia will fail to start.
 
 # Run Ontopia
 ## Windows
