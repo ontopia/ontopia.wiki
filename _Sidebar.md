@@ -22,7 +22,7 @@
   * [[Spring support|SpringSupport]]
   * [[Other languages|OtherLanguages]]
 * **Building Ontopia from source**
-  * [[ Howto build with Maven|HowToBuildOntopiaMaven]]
+  * [[Build from source|HowToBuild]]
 * **[[Roadmap|TheRoadmap]]**
   * [[ontopia-5.2|Ontopia52]]
   * [[ontopia-5.1|Ontopia51]]
