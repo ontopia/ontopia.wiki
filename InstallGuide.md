@@ -16,6 +16,8 @@ and not the source code if you just want to use Ontopia.
 > **Note**: Make sure there are no whitespace characters in your installation path, as Ontopia will fail to start.
 
 # Run Ontopia
+Running the Ontopia distribution basically comes down to running a Tomcat container instance.
+
 ## Windows
 Locate the `apache-tomcat/bin` directory in Windows Explorer and double-click on the startup.bat file.
 
