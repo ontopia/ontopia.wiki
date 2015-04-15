@@ -8,10 +8,10 @@ If you are a starting user of Ontopia, or want more general information, we reco
 [the Ontopia.net website](http://ontopia.net).
 
 ## Get Ontopia
-[<img src="http://www.ontopia.net/images/download-button.png"/>](releases/latest)
+[<img src="http://www.ontopia.net/images/download-button.png"/>](../releases/latest)
 
 ### Older versions
- * [Ontopia 5.2.2](releases/tag/ontopia-5.2.2)
+ * [Ontopia 5.2.2](../releases/tag/ontopia-5.2.2)
 
 > **Note**: Using older versions is not advised
 
