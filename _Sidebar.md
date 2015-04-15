@@ -24,9 +24,11 @@
   * [[Eclise support|EclipseSupport]]
   * [[Spring support|SpringSupport]]
   * [[Other languages|OtherLanguages]]
-* **Building Ontopia from source**
+
+**Building Ontopia from source**
   * [[Build from source|HowToBuild]]
-* **[[Roadmap|TheRoadmap]]**
+
+**[[Roadmap|TheRoadmap]]**
   * [[ontopia-5.1|Ontopia51]]
   * [[WishList]]
 
