@@ -1,0 +1,22 @@
+This page provides a step by step guide on how to install an Ontopia distribution.
+
+# Requirements
+> - [Java 1.7 JDK](http://www.oracle.com/technetwork/java/javase/downloads/) or higher
+
+# Get Ontopia
+You can download the latest release distribution from the 
+[Ontopia GitHub releases page](https://github.com/qsiebers/ontopia/releases). Make sure you download the distribution
+and not the source code if you just want to use Ontopia.
+
+# Install Ontopia
+ * Unpack the distribution in a location of your choice.
+> **Note**: Make sure there are no whitespace characters in your installation path, as Ontopia will fail to start.
+ * All the documentation is in the `doc` directory, have a look at `Installation and getting started` under 
+   `General documents` for more details on installation options.
+
+# Run Ontopia
+## Windows
+Locate the `apache-tomcat/bin` directory in Windows Explorer and double-click on the startup.bat file.
+
+## Unix
+Change directory to `apache-tomcat` in a terminal and execute the `bin/startup.sh` script.
