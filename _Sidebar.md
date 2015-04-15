@@ -27,7 +27,6 @@
 * **Building Ontopia from source**
   * [[Build from source|HowToBuild]]
 * **[[Roadmap|TheRoadmap]]**
-  * [[ontopia-5.2|Ontopia52]]
   * [[ontopia-5.1|Ontopia51]]
   * [[WishList]]
 
