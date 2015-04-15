@@ -1,20 +1,15 @@
 [[Introduction|Home]]
 
 **About Ontopia**
-  * [[Mission statement|MissionStatement]]
   * [[What's new|WhatsNew]]
-  * [[Users|OntopiaUsers]]
   * [[Modules]]
   * Support Ontopia
     * [[How to contribute|HowToContribute]]
     * [[Mailing list|MailingList]]
     * [[Reporting an issue|HowToReportIssues]]
-  * [[Screenshots]]
   * [[Download statistics|DownloadStats]]
 
-**Installation**
-  * [[Requirements|RuntimeEnvironment]]
-  * [[Java version|JavaVersionPolicy]]
+**[[Installation|InstallGuide]]**
 
 **Using Ontopia**
   * [[Ontopoly tips|OntopolyHowTo]]
