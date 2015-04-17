@@ -21,5 +21,4 @@ Here is a minimal POM that describes a dependency to Ontopia 5.0.1:
       <version>5.0.1</version>
     </dependency>
   </dependencies>
-</project>
 ```
