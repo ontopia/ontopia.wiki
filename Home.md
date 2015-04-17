@@ -32,11 +32,13 @@ applications yourself:
         <url>http://ontopia.googlecode.com/svn/maven-repository</url>
     </repository>
 </repositories>
-<dependency>
-    <groupId>net.ontopia</groupId>
-    <artifactId>ontopia-engine</artifactId>
-    <version>5.3.0</version>
-</dependency>
+<dependencies>
+    <dependency>
+        <groupId>net.ontopia</groupId>
+        <artifactId>ontopia-engine</artifactId>
+        <version>5.3.0</version>
+    </dependency>
+</dependencies>
 ````
 See the [[Modules]] page for more possible maven modules and their function.
 
