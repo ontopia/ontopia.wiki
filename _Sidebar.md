@@ -1,20 +1,20 @@
 [[Introduction|Home]]
 
 **About Ontopia**
-  * [[What's new|WhatsNew]]
-  * [[Modules]]
-  * Support Ontopia
-    * [[How to contribute|HowToContribute]]
-    * [[Mailing list|MailingList]]
-    * [[Reporting an issue|HowToReportIssues]]
-  * [[Download statistics|DownloadStats]]
+ * [[What's new / Changelog|WhatsNew]]
+ * [[Modules]]
+ * [[Download statistics|DownloadStats]]
 
 **[[Installation|InstallGuide]]**
+
+**Support Ontopia**
+ * [[How to contribute|HowToContribute]]
+ * [[Mailing list|MailingList]]
+ * [[Reporting an issue|HowToReportIssues]]
 
 **Using Ontopia**
   * [[Ontopoly tips|OntopolyHowTo]]
   * [[Tolog tips|TologTips]]
-  * [[Testing|UnitTestGuide]]
   * [[Maven support|MavenSupport]]
   * [[Eclise support|EclipseSupport]]
   * [[Spring support|SpringSupport]]
@@ -44,3 +44,4 @@
   * [[TologImplementations]]
   * [[TMAPI2]]
   * [[QueryLanguageIntegration]]
+  * [[Testing|UnitTestGuide]]
