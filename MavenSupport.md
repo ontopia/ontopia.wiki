@@ -9,7 +9,7 @@ Here is a minimal POM that describes a dependency to Ontopia 5.0.1:
 ```xml
 <repositories>
     <repository>
-        <id>ontopia</id>
+        <id>ontopia-releases</id>
         <url>http://ontopia.googlecode.com/svn/maven-repository</url>
     </repository>
 </repositories>
