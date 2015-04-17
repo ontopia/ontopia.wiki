@@ -7,8 +7,7 @@
 
 **[[Installation|InstallGuide]]**
 
-**Support Ontopia**
- * [[How to contribute|HowToContribute]]
+**[[Contribute|HowToContribute]]**
  * [[Mailing list|MailingList]]
  * [[Reporting an issue|HowToReportIssues]]
 
