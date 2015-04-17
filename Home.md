@@ -26,6 +26,12 @@ working with Topic Maps. See the [requirements](./InstallGuide#Requirements) and
 You can also use Ontopia as a [maven](https://maven.apache.org/) dependency, allowing you to build Topic Maps 
 applications yourself:
 ```xml
+<repositories>
+    <repository>
+        <id>ontopia-releases</id>
+        <url>http://ontopia.googlecode.com/svn/maven-repository</url>
+    </repository>
+</repositories>
 <dependency>
     <groupId>net.ontopia</groupId>
     <artifactId>ontopia-engine</artifactId>
