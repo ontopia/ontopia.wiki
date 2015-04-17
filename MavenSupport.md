@@ -7,18 +7,18 @@
 
 Here is a minimal POM that describes a dependency to Ontopia 5.0.1:
 ```xml
-  <repositories>
+<repositories>
     <repository>
-      <id>ontopia</id>
-      <url>http://ontopia.googlecode.com/svn/maven-repository</url>
+        <id>ontopia</id>
+        <url>http://ontopia.googlecode.com/svn/maven-repository</url>
     </repository>
-  </repositories>
+</repositories>
 
-  <dependencies>
+<dependencies>
     <dependency>
-      <groupId>net.ontopia</groupId>
-      <artifactId>ontopia-engine</artifactId>
-      <version>5.0.1</version>
+        <groupId>net.ontopia</groupId>
+        <artifactId>ontopia-engine</artifactId>
+        <version>5.0.1</version>
     </dependency>
-  </dependencies>
+</dependencies>
 ```
