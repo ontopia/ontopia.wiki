@@ -27,11 +27,6 @@
   * [[WishList]]
 
 **[[Sandbox|TheSandbox]]**
-  * [[SD-share|SDshareImplementation]]
-  * [[LifeRay integration|HowToBuildLiferayIntegration]]
-  * [[LifeRay todo|LiferayTodo]]
-  * [[Toma|TomaImplementation]]
-  * [[Sample application|StormbergSampleApp]]
 
 **Developing Ontopia**
   * [[BecomingACommitter]]
