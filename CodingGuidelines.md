@@ -8,7 +8,7 @@ If something is not specified in this document, Sun's [Code Conventions for the 
 
 This document is merely a specification of the exceptions from Sun's recommendations.
 
-All code must compile on Java 1.5. For more detail, see JavaVersionPolicy.
+All code must compile on Java 1.7. For more detail, see JavaVersionPolicy.
 
 ## Packages
 
