@@ -1,7 +1,9 @@
 This page provides a step by step guide on how to install an Ontopia distribution.
 
 # Requirements
-> - [Java 1.7 JDK](http://www.oracle.com/technetwork/java/javase/downloads/) or higher
+> - [Java 1.8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/) or higher
+
+It might still be possible to compile Ontopia under Java 7, but it is no longer supported.
 
 # Get Ontopia
 You can download the latest release distribution from the 
