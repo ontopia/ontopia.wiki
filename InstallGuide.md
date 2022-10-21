@@ -3,7 +3,7 @@ This page provides a step by step guide on how to install an Ontopia distributio
 # Requirements
 > - [Java 1.8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/) or higher
 
-It might still be possible to compile Ontopia under Java 7, but it is no longer supported. All deployed maven artifacts and the distribution will be compiled in Java 8.
+It might still be possible to compile Ontopia under Java 7, but it is no longer supported. All deployed maven artifacts and the distribution will be compiled in Java 8. It is possible to start the Tomcat 9 bundled in the distribution with Java 11, higher versions have not yet been tested.
 
 # Get Ontopia
 You can download the latest release distribution from the 
