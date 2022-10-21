@@ -2,7 +2,8 @@ This page captures download statistics so we don't lose them.
 
 | Release | Downloads |
 |:--------|:----------|
-| 5.3.0   |      2387 |
+| 5.4.0   |           |
+| 5.3.0   |      3314 |
 | 5.2.2   |      1517 |
 | 5.2.1   |      1059 |
 | 5.2.0   |       371 |
