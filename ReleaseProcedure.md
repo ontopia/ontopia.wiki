@@ -25,8 +25,8 @@ This wiki page describes how to go about making a new Ontopia release. It is kin
     * Link to the documentation 'what's new' page
     * Set the `latest` flag for the GitHub release if it is a full release
   * Publish the new documentation on ontopia.net (`/doc/X.Y.Z`)
-  * Add news item on project home page.
   * Write a blog entry about the new release.
+  * Add news item on project home page.
   * Post on Twitter about the release.
 
 The Maven Central Repository will update within an hour with the new release, the Maven search site can take up to a day.
