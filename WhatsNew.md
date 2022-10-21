@@ -2,6 +2,10 @@
 This document describes what has changed in Ontopia between releases,
 both at a higher level, and in more detail.
 
+# Ontopia 5.4.0
+
+The full release notes are available in [the documentation](https://ontopia.net/doc/current/whatsnew.html#ontopia-540-release-notes)
+
 # Ontopia 5.3.0
 
 This release is a bug fix and cleanup release and adds the new NameIF interface.
