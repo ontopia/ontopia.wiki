@@ -1,24 +1,18 @@
-## Ontopia's repositories
-  * Releases: http://ontopia.googlecode.com/svn/maven-repository/
-  * Snapshots: http://ontopia.googlecode.com/svn/maven-snapshot-repository/
+## Repository
 
+Ontopia releases since 5.3.0 are available in the [central Maven repository](https://search.maven.org/search?q=net.ontopia).
 
 ## Examples
 
-Here is a minimal POM that describes a dependency to Ontopia 5.0.1:
+Here is a minimal POM that describes a dependency to Ontopia 5.4.0:
 ```xml
-<repositories>
-    <repository>
-        <id>ontopia-releases</id>
-        <url>http://ontopia.googlecode.com/svn/maven-repository</url>
-    </repository>
-</repositories>
-
 <dependencies>
     <dependency>
         <groupId>net.ontopia</groupId>
         <artifactId>ontopia-engine</artifactId>
-        <version>5.0.1</version>
+        <version>5.4.0</version>
     </dependency>
 </dependencies>
 ```
+
+See [[Modules]] for the available Ontopia Maven modules.
