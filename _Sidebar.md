@@ -15,7 +15,6 @@
   * [[Ontopoly tips|OntopolyHowTo]]
   * [[Tolog tips|TologTips]]
   * [[Maven support|MavenSupport]]
-  * [[Eclise support|EclipseSupport]]
   * [[Spring support|SpringSupport]]
   * [[Other languages|OtherLanguages]]
 
