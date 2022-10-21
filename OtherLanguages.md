@@ -8,4 +8,4 @@ Jan Schreiber has described one way to access Ontopia from PHP in [this blog pos
 
 # Web services
 
-There is also a web service interface to Ontopia, called TMRAP, which can be accessed via plain HTTP and SOAP. See the product documentation (part of the download) for more details.
+The Ontopia REST API Ontopia provides the functionality to get and update topicmaps via HTTP. The SOAP based TMRAP protocol is provided by the TMRAP modules, but is no longer preferred.
