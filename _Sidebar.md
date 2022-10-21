@@ -23,7 +23,6 @@
 
 **[[Roadmap|TheRoadmap]]**
   * [[ontopia-5.1|Ontopia51]]
-  * [[WishList]]
 
 **[[Sandbox|TheSandbox]]**
 
