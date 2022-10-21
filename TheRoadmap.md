@@ -2,14 +2,10 @@
 
 This is a description of planned development of new high-level features for the next few Ontopia releases. Features which are generally agreed to be desirable, but for which no resources are available at the moment can be found in the WishList.
 
-# CMS integration
+# Remake of Omnigator
 
-Bouvet intends to develop an integration with an existing CMS system with full end-user functionality, probably Liferay or Alfresco. The integration should include
+Omnigator is due for an upgrade and should be ported to leverage the new REST API so that it can be used as a showcase and base client.
 
-  1. A kind of general guideline for how to approach CMS integration, to make it easier for people to build CMS integrations.
-  1. A framework of reusable code for building CMS integrations.
-  1. General support throughout Ontopia for CMS integrations.
+# Integration of the Ontopia JDO sandbox project
 
-# Maven support
-
-Baardern intends to add Maven support to the project. The exact requirements are still being defined.
+Ontopia JDO brings a new database backend to Ontopia, moving the code maintenance of the RDBMS layer from Ontopia to the open-source community. 
