@@ -1,3 +1,5 @@
+> ⚠️ The information on this page is no longer valid
+
 If you want to run the entire test suite, the easiest is to do
 ```
   ant test
