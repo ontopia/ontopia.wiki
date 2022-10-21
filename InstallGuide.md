@@ -11,17 +11,15 @@ You can download the latest release distribution from the
 and not the source code if you just want to use Ontopia.
 
 # Install Ontopia
- * Unpack the distribution in a location of your choice.
+ * Unpack the distribution in a location of your choice. Avoid directories with spaces in the name, as those might stop Ontopia from starting correctly.
  * All the documentation is in the `doc` directory, have a look at `Installation and getting started` under 
-   `General documents` for more details on installation options.
-
-> **Note**: Make sure there are no whitespace characters in your installation path, as Ontopia will fail to start.
+   `General documents` for more details on installation options. The documentation is also available [online](https://ontopia.net/doc/current/).
 
 # Run Ontopia
 Running the Ontopia distribution basically comes down to running a Tomcat container instance.
 
 ## Windows
-Locate the `apache-tomcat/bin` directory in Windows Explorer and double-click on the startup.bat file.
+Locate the `apache-tomcat/bin` directory in Windows Explorer and double-click on the `startup.bat` file.
 
-## Unix
+## Unix / Linux
 Change directory to `apache-tomcat` in a terminal and execute the `bin/startup.sh` script.
