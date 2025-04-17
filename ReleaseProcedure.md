@@ -19,6 +19,7 @@ This wiki page describes how to go about making a new Ontopia release. It is kin
     * Use the `target/checkout` folder created by the release steps
     * `mvn clean install -Pontopia-distribution-tomcat`
     * Zip the `ontopia-distribution-tomcat/target/ontopia-distribution-tomcat-X.Y.Z` folder as ontopia-X.Y.Z.zip
+    * Build and push the docker image
   * Create a new Release on GitHub, based on the newly created release tag
     * Add the distribution zip to the release
     * Create a changelog in the GitHub release if it is short
