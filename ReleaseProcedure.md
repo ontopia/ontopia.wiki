@@ -9,19 +9,14 @@ This wiki page describes how to go about making a new Ontopia release. It is kin
   * Grep the source code for @since %NEXT% tags and update those
   * Update the documentation date and version for changed files
   * Declare [[a feature freeze|FeatureFreezePolicy]]
-  * Execute `mvn release:prepare`
-    * Set the desired version (full/beta)
-    * Use the tag format `release-X.Y.Z`
-  * Execute `mvn release:perform`
-    * This will deploy the release to Maven Central via Sonatype OSS
-    * This requires you have a public GPG key
-  * Create the distribution package
-    * Use the `target/checkout` folder created by the release steps
-    * `mvn clean install -Pontopia-distribution-tomcat`
-    * Zip the `ontopia-distribution-tomcat/target/ontopia-distribution-tomcat-X.Y.Z` folder as ontopia-X.Y.Z.zip
-    * Build and push the docker image
+  * Start a [release](https://github.com/ontopia/ontopia/actions/workflows/release.yml) workflow
+    * Use the next logical version
+  * Approve the [Maven Central release](https://central.sonatype.com/publishing/deployments)
+  * Build and push the Docker image
+    * Use the new tag as source
+    * Make sure the first build the distribution (`mvn clean package -Pontopia-distribution-tomcat`)
   * Create a new Release on GitHub, based on the newly created release tag
-    * Add the distribution zip to the release
+    * Add the distribution zip to the release (can be downloaded from maven central, or from the docker build)
     * Create a changelog in the GitHub release if it is short
     * Link to the documentation 'what's new' page
     * Set the `latest` flag for the GitHub release if it is a full release
